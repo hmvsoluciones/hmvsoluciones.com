@@ -273,8 +273,8 @@ ol {
 .brand__word {
   font-family: var(--serif);
   font-weight: 700;
-  font-size: 1.18rem;
-  letter-spacing: -0.02em;
+  font-size: 1.38rem;
+  letter-spacing: -0.025em;
   color: var(--lime);
   line-height: 1;
   white-space: nowrap;
@@ -283,9 +283,9 @@ ol {
 .brand__word small {
   display: block;
   font-family: var(--sans);
-  font-size: 0.5rem;
+  font-size: 0.54rem;
   font-weight: 600;
-  letter-spacing: 0.3em;
+  letter-spacing: 0.28em;
   color: rgba(246, 243, 234, 0.6);
   margin-top: 0.35rem;
 }
@@ -630,6 +630,73 @@ ol {
 @media (prefers-reduced-motion: reduce) {
   .ticker__track {
     animation: none;
+  }
+}
+
+/* ---------- clientes ---------- */
+
+.clients {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  padding: clamp(1.5rem, 2.6vw, 2.2rem) 0;
+}
+
+.clients__inner {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr);
+  gap: clamp(1rem, 3vw, 2.5rem);
+  align-items: center;
+}
+
+.clients__label {
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--olive);
+  line-height: 1.7;
+}
+
+.clients__row {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: clamp(0.5rem, 1.4vw, 1.2rem);
+  align-items: center;
+}
+
+.clients__row img {
+  width: 100%;
+  height: 76px;
+  object-fit: contain;
+  filter: grayscale(1) contrast(0.95);
+  opacity: 0.62;
+  transition: opacity 0.3s var(--ease), filter 0.3s var(--ease);
+}
+
+.clients__row img:hover {
+  opacity: 1;
+  filter: none;
+}
+
+@media (max-width: 1080px) {
+  .clients__inner {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .clients__row {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .clients__row img {
+    height: 62px;
+  }
+}
+
+@media (max-width: 640px) {
+  .clients__row img {
+    height: 46px;
   }
 }
 
@@ -1429,7 +1496,7 @@ ol {
 }
 
 .foot__brand .brand__word {
-  font-size: 1.5rem;
+  font-size: 1.85rem;
 }
 
 .foot__brand p {
@@ -1814,7 +1881,7 @@ body:has(.site-nav.is-open) {
   }
 
   .brand__word {
-    font-size: 1rem;
+    font-size: 1.12rem;
   }
 
   .cap {
