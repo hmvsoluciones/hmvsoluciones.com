@@ -134,7 +134,7 @@
 
       if (channel === "whatsapp") {
         window.open(
-          "https://wa.me/5215518172592?text=" + encodeURIComponent(text),
+          "https://wa.me/525562072515?text=" + encodeURIComponent(text),
           "_blank",
           "noopener"
         );
