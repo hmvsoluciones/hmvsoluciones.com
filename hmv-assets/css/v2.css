@@ -2032,14 +2032,26 @@ body:has(.site-nav.is-open) {
   }
 
   .cap {
-    grid-template-columns: 2.4rem 1fr;
-    row-gap: 0.6rem;
-    padding-inline: 0;
+    display: block;
+    padding: 1.5rem 0;
   }
 
-  .cap p,
+  .cap__num {
+    display: block;
+    margin-bottom: 0.35rem;
+  }
+
+  .cap h3 {
+    font-size: 1.32rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .cap p {
+    font-size: 0.92rem;
+  }
+
   .cap__tags {
-    grid-column: 2;
+    margin-top: 0.8rem;
   }
 
   .svc {
