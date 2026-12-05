@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://hmvsoluciones.com/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://hmvsoluciones.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hmvsoluciones.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hmvsoluciones.com/"/>
+  </url>
+  <url>
+    <loc>https://hmvsoluciones.com/en/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://hmvsoluciones.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hmvsoluciones.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hmvsoluciones.com/"/>
+  </url>
+  <url>
+    <loc>https://hmvsoluciones.com/aviso-de-privacidad.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>
