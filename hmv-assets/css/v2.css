@@ -820,10 +820,6 @@ ol {
   transition: padding-left 0.3s var(--ease);
 }
 
-.svc:first-of-type {
-  border-top: 1px solid var(--line-light);
-}
-
 .svc__title {
   display: flex;
   align-items: baseline;
@@ -916,6 +912,7 @@ ol {
 
 .work__idx {
   position: absolute;
+  z-index: 2;
   top: 0.9rem;
   left: 0.9rem;
   background: var(--ink);
@@ -958,7 +955,6 @@ ol {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 0;
-  border-top: 1px solid var(--line-light);
 }
 
 .step {
@@ -1058,7 +1054,7 @@ ol {
 
 .quote {
   display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
+  grid-template-columns: 0.85fr 1.15fr;
   gap: clamp(1.6rem, 4vw, 4.5rem);
   align-items: center;
 }
@@ -1070,7 +1066,9 @@ ol {
 .quote__media img {
   width: 100%;
   aspect-ratio: 4 / 5;
+  max-height: 540px;
   object-fit: cover;
+  object-position: center 30%;
   filter: grayscale(1) contrast(1.05);
 }
 
@@ -1119,10 +1117,6 @@ ol {
 
 .faq details {
   border-bottom: 1px solid var(--line-light);
-}
-
-.faq details:first-of-type {
-  border-top: 1px solid var(--line-light);
 }
 
 .faq summary {
@@ -1540,6 +1534,88 @@ ol {
   color: var(--olive);
   text-decoration: underline;
   text-underline-offset: 2px;
+}
+
+/* ---------- páginas internas (aviso de privacidad) ---------- */
+
+.page-hero {
+  background: var(--ink);
+  color: var(--paper);
+  padding: clamp(6.5rem, 12vh, 9rem) 0 clamp(2.6rem, 5vw, 4rem);
+}
+
+.page-hero h1 {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: clamp(2.2rem, 4.6vw, 3.6rem);
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  margin: 0.9rem 0 1.2rem;
+}
+
+.page-hero .lead {
+  max-width: 62ch;
+  color: rgba(246, 243, 234, 0.68);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.section {
+  padding: clamp(2.6rem, 5vw, 4.5rem) 0;
+}
+
+.prose {
+  max-width: 780px;
+}
+
+.prose h2 {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: clamp(1.15rem, 1.7vw, 1.35rem);
+  letter-spacing: -0.015em;
+  margin: 2.2rem 0 0.6rem;
+}
+
+.prose h2:first-child {
+  margin-top: 0;
+}
+
+.prose p,
+.prose li {
+  font-size: 0.96rem;
+  line-height: 1.78;
+  color: var(--muted);
+  margin-bottom: 0.8rem;
+}
+
+.prose ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.prose ul li {
+  position: relative;
+  padding-left: 1.1rem;
+}
+
+.prose ul li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.72em;
+  width: 5px;
+  height: 5px;
+  background: var(--olive);
+}
+
+.prose a {
+  color: var(--olive);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.prose strong {
+  color: var(--ink);
 }
 
 /* ---------- responsive ---------- */
