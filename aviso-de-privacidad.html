@@ -16,41 +16,30 @@
     <link rel="icon" type="image/png" href="hmv-assets/images/favicon.png" />
     <link rel="preload" href="hmv-assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="hmv-assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="hmv-assets/css/site.css" />
-    <link rel="stylesheet" href="hmv-assets/css/sections.css" />
+    <link rel="stylesheet" href="hmv-assets/css/v2.css" />
   </head>
 
   <body id="top">
     <a class="skip" href="#contenido">Saltar al contenido</a>
 
-    <header class="site-header">
-      <div class="wrap site-header__inner">
-        <a class="brand" href="index.html" aria-label="HMV Soluciones, inicio">
-          <img class="logo-lime" src="hmv-assets/images/logob.png" alt="HMV Soluciones" width="118" height="44" />
-          <img class="logo-dark" src="hmv-assets/images/logo.png" alt="HMV Soluciones" width="118" height="44" />
-        </a>
+    <header class="site-header is-solid">
+      <a class="brand" href="index.html" aria-label="HMV Soluciones, inicio">
+        <span class="brand__word">HMV Soluciones<small>Consultoría tecnológica</small></span>
+      </a>
 
-        <button class="nav-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Abrir menú">
-          <span></span>
-        </button>
+      <nav class="site-nav" id="nav" aria-label="Principal">
+        <a href="index.html#capacidades">Capacidades</a>
+        <a href="index.html#servicios">Servicios</a>
+        <a href="index.html#casos">Casos</a>
+        <a href="index.html#proceso">Proceso</a>
+        <a href="index.html#preguntas">Preguntas</a>
+        <span class="nav-lang"><span class="on">ES</span> / <a href="en/index.html">EN</a></span>
+        <a class="nav-cta" href="index.html#contacto">Hablemos</a>
+      </nav>
 
-        <nav class="nav" id="nav" aria-label="Principal">
-          <ul class="nav__links">
-            <li><a href="index.html#capacidades">Capacidades</a></li>
-            <li><a href="index.html#servicios">Servicios</a></li>
-            <li><a href="index.html#casos">Casos</a></li>
-            <li><a href="index.html#preguntas">Preguntas</a></li>
-          </ul>
-          <div class="nav__side">
-            <div class="lang" aria-label="Idioma">
-              <a href="aviso-de-privacidad.html" aria-current="true">ES</a>
-              <span aria-hidden="true">/</span>
-              <a href="en/index.html" hreflang="en">EN</a>
-            </div>
-            <a class="btn btn--light btn--sm" href="index.html#contacto">Hablemos</a>
-          </div>
-        </nav>
-      </div>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <span></span>
+      </button>
     </header>
 
     <main id="contenido">
@@ -69,7 +58,7 @@
         <div class="wrap prose">
           <h2>Quién es el responsable</h2>
           <p>
-            HMV Soluciones, con domicilio en Morelia, Michoacán, México, es responsable del
+            HMV Soluciones, con domicilio en Michoacán, México, es responsable del
             tratamiento de los datos personales que recaba a través de este sitio.
           </p>
 
@@ -137,12 +126,14 @@
 
     <footer class="site-footer">
       <div class="wrap">
-        <div class="footer-bottom">
+        <div class="foot__bottom">
           <span>© <span data-current-year>2026</span> HMV Soluciones. Todos los derechos reservados.</span>
           <span>
             <a href="aviso-de-privacidad.html">Aviso de privacidad</a>
-            <span aria-hidden="true"> · </span>
+            &nbsp;·&nbsp;
             <a href="en/index.html" hreflang="en">English</a>
+            &nbsp;·&nbsp;
+            <a href="index.html">Inicio</a>
           </span>
         </div>
       </div>
