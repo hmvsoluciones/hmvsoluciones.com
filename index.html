@@ -1,1191 +1,1054 @@
 <!DOCTYPE html>
-<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
-<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
-<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
-<!--[if gt IE 8]><!-->
-<html>
-  <!--<![endif]-->
+<html lang="es-MX">
   <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
-    <meta
-      name="description"
-      content="¡Bienvenido a HMV Soluciones, expertos en desarrollo de tecnología y sistemas! Somos una empresa dedicada a proporcionar soluciones tecnológicas personalizadas y eficientes a nuestros clientes, sumamos más de 10 años de experiencia en el mercado.
-
-En HMV Soluciones, nuestro objetivo es ofrecer servicios de alta calidad para ayudar a nuestros clientes a mejorar su eficiencia y productividad. Desde el desarrollo de software y aplicaciones web hasta la creación de sistemas de seguridad y redes, ofrecemos soluciones innovadoras que satisfacen las necesidades específicas de cada cliente.
-
-Nuestro equipo de expertos está compuesto por ingenieros altamente capacitados y experimentados en las últimas tecnologías del mercado, lo que nos permite garantizar un servicio de calidad superior. Nos enorgullece mantenernos actualizados con los últimos avances en tecnología, y estamos comprometidos con la mejora continua para asegurar que nuestros clientes obtengan los mejores resultados posibles.
-
-En HMV Soluciones, nos esforzamos por brindar una atención personalizada y cercana a cada uno de nuestros clientes, asegurándonos de que sus necesidades sean atendidas de manera oportuna y eficiente. Nos aseguramos de entender las necesidades de cada cliente para proporcionar soluciones adaptadas a sus requerimientos.
-
-No dude en contactarnos para obtener más información sobre nuestros servicios y cómo podemos ayudarlo a mejorar su negocio. ¡En HMV Soluciones, estamos listos para llevar su tecnología al siguiente nivel!"
-    />
-
-    <meta name="author" content="HMV Soluciones" />
-
-    <title>HMV Soluciones</title>
-
-    <!-- Mobile Specific Meta
-  ================================================== -->
+    <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <!-- Favicon -->
-    <link
-      rel="shortcut icon"
-      type="image/x-icon"
-      href="hmv-assets/images/favicon.png"
+    <title>HMV Soluciones | Software a la medida, automatización e IA en México</title>
+    <meta
+      name="description"
+      content="Diseñamos, construimos y operamos software a la medida, automatización con IA y gobierno de TI para empresas en México. Consultoría tecnológica desde 2017, con equipos de producto, QA y marcos ágiles."
     />
+    <link rel="canonical" href="https://hmvsoluciones.com/" />
+    <link rel="alternate" hreflang="es-MX" href="https://hmvsoluciones.com/" />
+    <link rel="alternate" hreflang="en" href="https://hmvsoluciones.com/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://hmvsoluciones.com/" />
 
-    <!-- CSS
-  ================================================== -->
-    <!-- Themefisher Icon font -->
-    <link
-      rel="stylesheet"
-      href="hmv-assets/plugins/themefisher-font/style.css"
+    <meta name="theme-color" content="#10191b" />
+    <meta name="author" content="HMV Soluciones" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="HMV Soluciones" />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:url" content="https://hmvsoluciones.com/" />
+    <meta
+      property="og:title"
+      content="HMV Soluciones | Software a la medida, automatización e IA"
     />
-    <!-- bootstrap.min css -->
-    <link
-      rel="stylesheet"
-      href="hmv-assets/plugins/bootstrap/css/bootstrap.min.css"
+    <meta
+      property="og:description"
+      content="Convertimos procesos complejos en software que tu equipo sí usa: aplicaciones a la medida, automatización con IA, arquitectura, QA y gobierno de TI."
     />
-    <!-- Lightbox.min css -->
-    <link
-      rel="stylesheet"
-      href="hmv-assets/plugins/lightbox2/dist/css/lightbox.min.css"
+    <meta property="og:image" content="https://hmvsoluciones.com/hmv-assets/img/og-hmv.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="HMV Soluciones | Software a la medida e IA" />
+    <meta
+      name="twitter:description"
+      content="Consultoría tecnológica en México: software a la medida, automatización con IA, arquitectura, QA y gobierno de TI."
     />
-    <!-- animation css -->
-    <link rel="stylesheet" href="hmv-assets/plugins/animate/animate.css" />
-    <!-- Slick Carousel -->
-    <link rel="stylesheet" href="hmv-assets/plugins/slick/slick.css" />
-    <!-- Main Stylesheet -->
-    <link rel="stylesheet" href="hmv-assets/css/style.css" />
+    <meta name="twitter:image" content="https://hmvsoluciones.com/hmv-assets/img/og-hmv.jpg" />
+
+    <link rel="icon" type="image/png" href="hmv-assets/images/favicon.png" />
+    <link rel="apple-touch-icon" href="hmv-assets/images/favicon.png" />
+
+    <link rel="preload" href="hmv-assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="hmv-assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="hmv-assets/css/site.css" />
+    <link rel="stylesheet" href="hmv-assets/css/sections.css" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": ["ProfessionalService", "Organization"],
+            "@id": "https://hmvsoluciones.com/#organization",
+            "name": "HMV Soluciones",
+            "url": "https://hmvsoluciones.com/",
+            "logo": "https://hmvsoluciones.com/hmv-assets/images/logo.png",
+            "image": "https://hmvsoluciones.com/hmv-assets/img/og-hmv.jpg",
+            "description": "Consultoría y desarrollo de tecnología: aplicaciones a la medida, automatización con IA, arquitectura de software, QA, marcos ágiles y gobierno de TI.",
+            "foundingDate": "2017",
+            "email": "servicio@hmvsoluciones.com",
+            "telephone": "+52-55-1817-2592",
+            "priceRange": "$$",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Morelia",
+              "addressRegion": "Michoacán",
+              "addressCountry": "MX"
+            },
+            "areaServed": [
+              { "@type": "Country", "name": "México" },
+              { "@type": "Place", "name": "Latinoamérica" }
+            ],
+            "knowsAbout": [
+              "Desarrollo de software a la medida",
+              "Aplicaciones web",
+              "Automatización con inteligencia artificial",
+              "Agentes de IA",
+              "Arquitectura de microservicios",
+              "DevOps",
+              "Metodologías ágiles",
+              "Scrum",
+              "SAFe",
+              "Aseguramiento de calidad y pruebas",
+              "BPMN",
+              "ITIL",
+              "COBIT",
+              "Gobierno de TI"
+            ],
+            "sameAs": [
+              "https://www.linkedin.com/company/hmv-soluciones/",
+              "https://www.facebook.com/HMV-Soluciones-101028005086903"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "telephone": "+52-55-1817-2592",
+              "email": "servicio@hmvsoluciones.com",
+              "availableLanguage": ["es", "en"]
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://hmvsoluciones.com/#website",
+            "url": "https://hmvsoluciones.com/",
+            "name": "HMV Soluciones",
+            "inLanguage": "es-MX",
+            "publisher": { "@id": "https://hmvsoluciones.com/#organization" }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://hmvsoluciones.com/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Cómo empiezo un proyecto con HMV Soluciones?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Escríbenos por WhatsApp o correo y agendamos una llamada de diagnóstico de 30 minutos sin costo. Revisamos tu proceso, tus sistemas actuales y tus restricciones; después te decimos con claridad si somos el equipo adecuado y qué seguiría."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Trabajan con empresas fuera de Ciudad de México y Morelia?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí. Trabajamos en remoto con clientes de todo México y Latinoamérica, con reuniones por videollamada y entregas por etapas."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo cobran los proyectos?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Por proyecto con alcance y entregables definidos, o por equipo dedicado con un costo mensual. En ambos casos la propuesta incluye precio por etapa antes de empezar."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Pueden continuar un proyecto que ya está en marcha?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí. Empezamos con una revisión de código y arquitectura para entender el estado real, identificar riesgos y proponer un plan de continuación."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué tecnologías utilizan?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Trabajamos con Java, TypeScript, React, Astro, Flutter, PHP, PostgreSQL y MySQL, APIs e integraciones, Docker y despliegues en nube. Elegimos la tecnología según el problema, no al revés."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Firman acuerdos de confidencialidad?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí. Firmamos NDA antes de revisar información sensible y trabajamos con accesos mínimos necesarios."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
 
-  <body id="body">
-    <!--
-  Start Preloader
-  ==================================== -->
-    <div id="preloader">
-      <div class="preloader">
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-    </div>
-    <!--
-  End Preloader
-  ==================================== -->
+  <body id="top">
+    <a class="skip" href="#contenido">Saltar al contenido</a>
 
-    <!--
-Fixed Navigation
-==================================== -->
-    <header class="navigation fixed-top">
-      <div class="container">
-        <!-- main nav -->
-        <nav class="navbar navbar-expand-lg navbar-light">
-          <!-- logo -->
-          <a class="navbar-brand logo" href="index.html">
-            <img
-              class="logo-default"
-              src="hmv-assets/images/logo.png"
-              width="100px"
-              alt="logo"
-            />
-            <img
-              class="logo-white"
-              src="hmv-assets/images/logo-white.png"
-              width="100px"
-              alt="logo"
-            />
-          </a>
-          <!-- /logo -->
-          <button
-            class="navbar-toggler"
-            type="button"
-            data-toggle="collapse"
-            data-target="#navigation"
-            aria-controls="navigation"
-            aria-expanded="false"
-            aria-label="Toggle navigation"
-          >
-            <span class="navbar-toggler-icon"></span>
-          </button>
+    <!-- ============================ header ============================ -->
+    <header class="site-header">
+      <div class="wrap site-header__inner">
+        <a class="brand" href="index.html" aria-label="HMV Soluciones, inicio">
+          <img class="logo-lime" src="hmv-assets/images/logob.png" alt="HMV Soluciones" width="118" height="44" />
+          <img class="logo-dark" src="hmv-assets/images/logo.png" alt="HMV Soluciones" width="118" height="44" />
+        </a>
 
-          <div class="collapse navbar-collapse" id="navigation">
-            <ul class="navbar-nav ml-auto text-center">
-              <li class="nav-item">
-                <a class="nav-link" data-langkey="about-us" href="#about"></a>
-              </li>
-              <li class="nav-item">
-                <a
-                  class="nav-link"
-                  data-langkey="services"
-                  href="#services"
-                ></a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#skills" data-langkey="skills"></a>
-              </li>
-              <li class="nav-item">
-                <a
-                  class="nav-link"
-                  href="#portfolio"
-                  data-langkey="our-work"
-                ></a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#process" data-langkey="process"></a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#contact" data-langkey="contact"></a>
-              </li>
-              <li class="nav-item dropdown active">
-                <a
-                  class="nav-link dropdown-toggle"
-                  href="#"
-                  id="navbarDropdown"
-                  role="button"
-                  data-toggle="dropdown"
-                  aria-haspopup="true"
-                  aria-expanded="false"
-                  data-langkey="lang"
-                >
-                </a>
-                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                  <a class="dropdown-item" href="#" >
-                    <img
-                      src="hmv-assets/images/es-flag.png"
-                      style="width: 25px;"
-                      class="language"
-                      data-lang="es"
-                      alt="Spanish Flag"
-                    />
-                    <span onclick="switchLanguage('es');" data-langkey="langES"></span>
-                  </a>
-                  <a class="dropdown-item" href="#">
-                    <img
-                      src="hmv-assets/images/en-flag.png"
-                      style="width: 25px;"
-                      class="language"
-                      data-lang="en"
-                      alt="British Flag"
-                    />
-                    <span onclick="switchLanguage('en');" data-langkey="langEN"></span>
-                  </a>
-                </div>
-              </li>
-            </ul>
+        <button class="nav-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Abrir menú">
+          <span></span>
+        </button>
+
+        <nav class="nav" id="nav" aria-label="Principal">
+          <ul class="nav__links">
+            <li><a href="#capacidades">Capacidades</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#casos">Casos</a></li>
+            <li><a href="#proceso">Proceso</a></li>
+            <li><a href="#preguntas">Preguntas</a></li>
+          </ul>
+          <div class="nav__side">
+            <div class="lang" aria-label="Idioma">
+              <a href="index.html" aria-current="true" hreflang="es-MX">ES</a>
+              <span aria-hidden="true">/</span>
+              <a href="en/index.html" hreflang="en">EN</a>
+            </div>
+            <a class="btn btn--light btn--sm" href="#contacto">Hablemos</a>
           </div>
         </nav>
-        <!-- /main nav -->
       </div>
     </header>
-    <!--
-End Fixed Navigation
-==================================== -->
 
-    <div class="hero-slider">
-      <div
-        class="slider-item th-fullpage hero-area"
-        style="background-image: url(hmv-assets/images/slider/slider-bg-1.jpg)"
-      >
-        <div class="container">
-          <div class="row">
-            <div class="col-md-12 text-center">
-              <h1
-                data-duration-in=".3"
-                data-animation-in="fadeInUp"
-                data-delay-in=".1"
-                data-langkey="main-title1"
-              ></h1>
-              <p
-                data-duration-in=".3"
-                data-animation-in="fadeInUp"
-                data-delay-in=".5"
-                data-langkey="main-title1-desc"
-              ></p>
+    <main id="contenido">
+      <!-- ============================= hero ============================= -->
+      <section class="hero">
+        <div class="wrap hero__grid">
+          <div>
+            <p class="eyebrow">Consultoría tecnológica · México · Desde 2017</p>
+            <h1>Convertimos procesos complejos en software que tu equipo <em>sí usa</em>.</h1>
+            <p class="hero__sub">
+              Diseñamos, construimos y operamos aplicaciones a la medida, automatización
+              con IA y gobierno de TI para empresas en crecimiento. Detrás hay un equipo
+              con más de 20 años de experiencia en salud, banca, seguros, eventos y flotas.
+            </p>
+            <div class="hero__actions">
               <a
-                data-duration-in=".3"
-                data-animation-in="fadeInUp"
-                data-delay-in=".8"
-                class="btn btn-main"
-                href="#services"
-                data-langkey="explore-us"
-              ></a>
+                class="btn btn--lime"
+                href="https://wa.me/5215518172592?text=Hola%20HMV%20Soluciones%2C%20quiero%20agendar%20un%20diagn%C3%B3stico%20de%2030%20minutos."
+                target="_blank"
+                rel="noopener"
+              >
+                Agenda un diagnóstico
+                <span class="arrow" aria-hidden="true">→</span>
+              </a>
+              <a class="btn btn--light" href="#capacidades">Ver capacidades</a>
+            </div>
+            <div class="hero__meta">
+              <span>Respuesta en menos de 24 h hábiles</span>
+              <span>CDMX y Morelia</span>
+              <span>Proyectos en toda LATAM</span>
             </div>
           </div>
-        </div>
-      </div>
-      <div
-        class="slider-item th-fullpage hero-area"
-        style="background-image: url(hmv-assets/images/slider/slider-bg-2.jpg)"
-      >
-        <div class="container">
-          <div class="row">
-            <div class="col-md-12 text-center">
-              <h1
-                data-duration-in=".3"
-                data-animation-in="fadeInDown"
-                data-delay-in=".1"
-                data-langkey="main-title2"
-              ></h1>
-              <p
-                data-duration-in=".3"
-                data-animation-in="fadeInDown"
-                data-delay-in=".5"
-                data-langkey="main-title2-desc"
-              ></p>
-              <a
-                data-duration-in=".3"
-                data-animation-in="fadeInDown"
-                data-delay-in=".8"
-                class="btn btn-main"
-                href="#services"
-                data-langkey="explore-us"
-              ></a>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div
-        class="slider-item th-fullpage hero-area"
-        style="background-image: url(hmv-assets/images/slider/slider-bg-3.jpg)"
-      >
-        <div class="container">
-          <div class="row">
-            <div class="col-md-12 text-center">
-              <h1
-                data-duration-in=".3"
-                data-animation-in="fadeInDown"
-                data-delay-in=".1"
-                data-langkey="main-title3"
-              ></h1>
-              <p
-                data-duration-in=".3"
-                data-animation-in="fadeInDown"
-                data-delay-in=".5"
-                data-langkey="main-title3-desc"
-              ></p>
-              <a
-                data-duration-in=".3"
-                data-animation-in="fadeInDown"
-                data-delay-in=".8"
-                class="btn btn-main"
-                href="#services"
-                data-langkey="explore-us"
-              ></a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <!--
-Start About Section
-==================================== -->
-    <section class="about" id="about">
-      <div class="container">
-        <div class="row">
-          <!-- section title -->
-          <div class="title text-center">
-            <h2 data-langkey="about-us"></h2>
-            <p data-langkey="about-us-info"></p>
-            <div class="border"></div>
-          </div>
-          <!-- /section title -->
 
-          <div class="col-md-6">
-            <img
-              src="hmv-assets/images/hmv.webp"
-              style="border-radius: 15px"
-              class="img-fluid"
-              alt=""
-            />
-          </div>
-          <div class="col-md-6">
-            <h2 data-langkey="mission"></h2>
-            <p data-langkey="mission-info"></p>
-            <h2 data-langkey="vision"></h2>
-            <p data-langkey="vision-info"></p>
-            <h4 value="values"></h4>
-            <ul class="feature-list">
+          <aside class="index-panel" aria-label="Índice de capacidades">
+            <div class="index-panel__head">
+              <h2>Índice de capacidades</h2>
+              <span>2026</span>
+            </div>
+            <ul class="index-list">
               <li>
-                <i class="tf-ion-android-checkmark-circle"></i>
-                <span data-langkey="value1"></span>
+                <span class="num">01</span>
+                <span>
+                  <span class="t">Tecnología e innovación</span>
+                  <span class="d">IA, agentes, automatizaciones, aplicaciones web</span>
+                </span>
               </li>
               <li>
-                <i class="tf-ion-android-checkmark-circle"></i>
-                <span data-langkey="value2"></span>
+                <span class="num">02</span>
+                <span>
+                  <span class="t">Arquitectura e ingeniería</span>
+                  <span class="d">Microservicios, DevOps, arquitectura de software</span>
+                </span>
               </li>
               <li>
-                <i class="tf-ion-android-checkmark-circle"></i>
-                <span data-langkey="value3"></span>
+                <span class="num">03</span>
+                <span>
+                  <span class="t">Metodologías ágiles</span>
+                  <span class="d">Scrum, Scrum of Scrums, SAFe, Essence</span>
+                </span>
               </li>
               <li>
-                <i class="tf-ion-android-checkmark-circle"></i>
-                <span data-langkey="value4"></span>
+                <span class="num">04</span>
+                <span>
+                  <span class="t">Gestión y aseguramiento</span>
+                  <span class="d">PMO, riesgos, QA, pruebas funcionales y UAT</span>
+                </span>
               </li>
               <li>
-                <i class="tf-ion-android-checkmark-circle"></i>
-                <span data-langkey="value5"></span>
+                <span class="num">05</span>
+                <span>
+                  <span class="t">Gobernanza y procesos</span>
+                  <span class="d">ITIL, COBIT, BPMN, análisis de negocio</span>
+                </span>
               </li>
               <li>
-                <i class="tf-ion-android-checkmark-circle"></i>
-                <span data-langkey="value6"></span>
-              </li>
-              <li>
-                <i class="tf-ion-android-checkmark-circle"></i>
-                <span data-langkey="value7"></span>
+                <span class="num">06</span>
+                <span>
+                  <span class="t">Datos y producto</span>
+                  <span class="d">Bases de datos, tableros, prototipado UX/UI</span>
+                </span>
               </li>
             </ul>
-            <a
-              href="#services"
-              class="btn btn-main mt-20"
-              data-langkey="about-us"
-            ></a>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ========================== clientes ========================== -->
+      <section class="logos" aria-label="Clientes">
+        <div class="wrap">
+          <p class="logos__label">Equipos que han confiado en nosotros</p>
+          <div class="logos__row">
+            <img src="hmv-assets/images/client-logo/logo-1.png" alt="Cliente 1" loading="lazy" />
+            <img src="hmv-assets/images/client-logo/logo-2.png" alt="Cliente 2" loading="lazy" />
+            <img src="hmv-assets/images/client-logo/logo-3.png" alt="Cliente 3" loading="lazy" />
+            <img src="hmv-assets/images/client-logo/logo-4.png" alt="Cliente 4" loading="lazy" />
+            <img src="hmv-assets/images/client-logo/logo-5.png" alt="Cliente 5" loading="lazy" />
+            <img src="hmv-assets/images/client-logo/logo-6.png" alt="Cliente 6" loading="lazy" />
+            <img src="hmv-assets/images/client-logo/logo-7.png" alt="Cliente 7" loading="lazy" />
+            <img src="hmv-assets/images/client-logo/logo-8.png" alt="Cliente 8" loading="lazy" />
           </div>
         </div>
-        <!-- End row -->
-      </div>
-      <!-- End container -->
-    </section>
-    <!-- End section -->
-    <!--
-Start Call To Action
-==================================== -->
-    <section class="call-to-action-2 section">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-12 text-center">
-            <h2 data-langkey="motivation-phrase"></h2>
-          </div>
-        </div>
-        <!-- End row -->
-      </div>
-      <!-- End container -->
-    </section>
-    <!-- End section -->
-    <!-- Start Services Section
-		==================================== -->
+      </section>
 
-    <section class="services" id="services">
-      <div class="container">
-        <div class="row no-gutters">
-          <!-- section title -->
-          <div class="col-12">
-            <div class="title text-center">
-              <h2 data-langkey="services"></h2>
-              <p></p>
-              <div class="border"></div>
-            </div>
+      <!-- ======================== capacidades ======================== -->
+      <section class="section" id="capacidades">
+        <div class="wrap">
+          <div class="section-head" data-reveal>
+            <p class="kicker">01 — Capacidades</p>
+            <h2>De la idea al sistema en producción</h2>
+            <p class="lead">
+              No vendemos horas: armamos el equipo y el método que tu proyecto necesita.
+              Estas son las seis áreas donde trabajamos todos los días.
+            </p>
           </div>
-          <!-- /section title -->
 
-          <!-- Single Service Item -->
-          <div class="col-lg-4 col-sm-6 mb-4 mb-lg-0">
-            <div class="service-block p-4 color-bg text-center">
-              <div class="service-icon text-center">
-                <i class="tf-ion-android-globe"></i>
+          <div class="cap-grid">
+            <article class="cap" data-reveal>
+              <div class="cap__top">
+                <span class="cap__num">01</span>
+                <span class="cap__icon" aria-hidden="true">
+                  <svg viewBox="0 0 40 40">
+                    <rect x="8" y="8" width="24" height="24" rx="4" />
+                    <rect x="15" y="15" width="10" height="10" rx="2" />
+                    <path d="M15 3v5M25 3v5M15 32v5M25 32v5M3 15h5M3 25h5M32 15h5M32 25h5" />
+                  </svg>
+                </span>
               </div>
-              <h3 data-langkey="service1"></h3>
-              <p data-langkey="service1-desc"></p>
-            </div>
-          </div>
-          <!-- End Single Service Item -->
-
-          <!-- Single Service Item -->
-          <div class="col-lg-4 col-sm-6 mb-4 mb-lg-0">
-            <div class="service-block p-4 text-center">
-              <div class="service-icon text-center">
-                <i class="tf-ion-ios-alarm-outline"></i>
-              </div>
-              <h3 data-langkey="service2"></h3>
-              <p data-langkey="service2-desc"></p>
-            </div>
-          </div>
-          <!-- End Single Service Item -->
-
-          <!-- Single Service Item -->
-          <div class="col-lg-4 col-sm-6 mb-4 mb-lg-0">
-            <div class="service-block p-4 color-bg text-center">
-              <div class="service-icon text-center">
-                <i class="tf-ion-ios-book-outline"></i>
-              </div>
-              <h3 data-langkey="service3"></h3>
-              <p data-langkey="service3-desc"></p>
-            </div>
-          </div>
-          <!-- End Single Service Item -->
-
-          <!-- Single Service Item -->
-          <div class="col-lg-4 col-sm-6 mb-4 mb-lg-0">
-            <div class="service-block p-4 text-center">
-              <div class="service-icon text-center">
-                <i class="tf-ion-ios-briefcase-outline"></i>
-              </div>
-              <h3 data-langkey="service4"></h3>
-              <p data-langkey="service4-desc"></p>
-            </div>
-          </div>
-          <!-- End Single Service Item -->
-
-          <!-- Single Service Item -->
-          <div class="col-lg-4 col-sm-6 mb-4 mb-lg-0">
-            <div class="service-block p-4 color-bg text-center">
-              <div class="service-icon text-center">
-                <i class="tf-ion-ios-crop"></i>
-              </div>
-              <h3 data-langkey="service5"></h3>
-              <p data-langkey="service5-desc"></p>
-            </div>
-          </div>
-          <!-- End Single Service Item -->
-
-          <!-- Single Service Item -->
-          <div class="col-lg-4 col-sm-6 mb-4 mb-lg-0">
-            <div class="service-block p-4 text-center">
-              <div class="service-icon text-center">
-                <i class="tf-ion-ios-home-outline"></i>
-              </div>
-              <h3 data-langkey="service6"></h3>
-              <p data-langkey="service6-desc"></p>
-            </div>
-          </div>
-          <!-- End Single Service Item -->
-        </div>
-        <!-- End row -->
-      </div>
-      <!-- End container -->
-    </section>
-    <!-- End section -->
-    <!--
-Start Call To Action
-==================================== -->
-    <section class="call-to-action section">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-12 text-center">
-            <h2 data-langkey="create-together"></h2>
-            <p data-langkey="create-together-desc"></p>
-            <a
-              href="#contact"
-              class="btn btn-main"
-              data-langkey="contact-us"
-            ></a>
-          </div>
-        </div>
-        <!-- End row -->
-      </div>
-      <!-- End container -->
-    </section>
-    <!-- End section -->
-    <!-- Start Team Skills
-		=========================================== -->
-
-    <section class="team-skills section-sm" id="skills">
-      <div class="container">
-        <div class="row">
-          <!-- section title -->
-          <div class="col-12">
-            <div class="title text-center">
-              <h2 data-langkey="skills"></h2>
-              <p data-langkey="skills-desc"></p>
-              <div class="border"></div>
-            </div>
-          </div>
-          <!-- /section title -->
-
-          <div class="col-md-5">
-            <div class="team-skills-content">
-              <h2 data-langkey="contact"></h2>
-              <p data-langkey="skills-info"></p>
-              <a
-                href="#contact"
-                class="btn btn-main mt-20"
-                data-langkey="contact"
-              ></a>
-            </div>
-          </div>
-          <div class="col-md-6 col-md-offset-1">
-            <div class="progress-block">
-              <ul>
-                <li>
-                  <span data-langkey="skill1"></span>
-                  <div class="progress">
-                    <div class="progress-bar" style="width: 90%"></div>
-                  </div>
-                </li>
-                <li>
-                  <span data-langkey="skill2"></span>
-                  <div class="progress">
-                    <div class="progress-bar" style="width: 90%"></div>
-                  </div>
-                </li>
-                <li>
-                  <span data-langkey="skill3"></span>
-                  <div class="progress">
-                    <div class="progress-bar" style="width: 90%"></div>
-                  </div>
-                </li>
-                <li>
-                  <span data-langkey="skill4"></span>
-                  <div class="progress">
-                    <div class="progress-bar" style="width: 90%"></div>
-                  </div>
-                </li>
-                <li>
-                  <span data-langkey="skill5"></span>
-                  <div class="progress">
-                    <div class="progress-bar" style="width: 90%"></div>
-                  </div>
-                </li>
-                <li>
-                  <span data-langkey="skill6"></span>
-                  <div class="progress">
-                    <div class="progress-bar" style="width: 90%"></div>
-                  </div>
-                </li>
-                <li>
-                  <span data-langkey="skill7"></span>
-                  <div class="progress">
-                    <div class="progress-bar" style="width: 90%"></div>
-                  </div>
-                </li>
-                <li>
-                  <span data-langkey="skill8"></span>
-                  <div class="progress">
-                    <div class="progress-bar" style="width: 50%"></div>
-                  </div>
-                </li>
-                <li>
-                  <span data-langkey="skill9"></span>
-                  <div class="progress">
-                    <div class="progress-bar" style="width: 100%"></div>
-                  </div>
-                </li>
+              <h3>Tecnología e innovación</h3>
+              <p>
+                Automatizamos lo repetitivo y construimos producto digital: aplicaciones
+                web, agentes de IA y flujos que conectan tus sistemas actuales.
+              </p>
+              <ul class="tags">
+                <li>IA</li>
+                <li>Agentes</li>
+                <li>Automatización</li>
+                <li>Apps web</li>
               </ul>
+            </article>
+
+            <article class="cap" data-reveal data-reveal-delay="60">
+              <div class="cap__top">
+                <span class="cap__num">02</span>
+                <span class="cap__icon" aria-hidden="true">
+                  <svg viewBox="0 0 40 40">
+                    <path d="M20 6l14 8-14 8L6 14z" />
+                    <path d="M6 20l14 8 14-8" />
+                    <path d="M6 27l14 8 14-8" />
+                  </svg>
+                </span>
+              </div>
+              <h3>Arquitectura e ingeniería</h3>
+              <p>
+                Diseñamos sistemas que aguantan crecimiento: microservicios, integraciones,
+                pipelines de despliegue y decisiones técnicas documentadas.
+              </p>
+              <ul class="tags">
+                <li>Microservicios</li>
+                <li>DevOps</li>
+                <li>APIs</li>
+                <li>Nube</li>
+              </ul>
+            </article>
+
+            <article class="cap" data-reveal data-reveal-delay="120">
+              <div class="cap__top">
+                <span class="cap__num">03</span>
+                <span class="cap__icon" aria-hidden="true">
+                  <svg viewBox="0 0 40 40">
+                    <path d="M33 20a13 13 0 11-4-9.5" />
+                    <path d="M33 7v6h-6" />
+                    <circle cx="20" cy="20" r="4" />
+                  </svg>
+                </span>
+              </div>
+              <h3>Metodologías ágiles</h3>
+              <p>
+                Implementamos Scrum, Scrum of Scrums y SAFe con acompañamiento real:
+                ceremonias que sirven, métricas honestas y equipos que se autoorganizan.
+              </p>
+              <ul class="tags">
+                <li>Scrum</li>
+                <li>SAFe</li>
+                <li>Kanban</li>
+                <li>Essence</li>
+              </ul>
+            </article>
+
+            <article class="cap" data-reveal>
+              <div class="cap__top">
+                <span class="cap__num">04</span>
+                <span class="cap__icon" aria-hidden="true">
+                  <svg viewBox="0 0 40 40">
+                    <path d="M20 4l13 5v10c0 8-5.5 14-13 17-7.5-3-13-9-13-17V9z" />
+                    <path d="M14 20l4 4 8-8" />
+                  </svg>
+                </span>
+              </div>
+              <h3>Gestión y aseguramiento</h3>
+              <p>
+                PMO, gestión de riesgos y calidad: pruebas funcionales, UAT, reportería y
+                seguimiento para que lo entregado sea lo acordado.
+              </p>
+              <ul class="tags">
+                <li>PMO</li>
+                <li>Riesgos</li>
+                <li>QA</li>
+                <li>UAT</li>
+              </ul>
+            </article>
+
+            <article class="cap" data-reveal data-reveal-delay="60">
+              <div class="cap__top">
+                <span class="cap__num">05</span>
+                <span class="cap__icon" aria-hidden="true">
+                  <svg viewBox="0 0 40 40">
+                    <rect x="5" y="7" width="12" height="9" rx="1.5" />
+                    <rect x="24" y="24" width="11" height="9" rx="1.5" />
+                    <path d="M17 11.5h5a3 3 0 013 3v9a3 3 0 003 3" />
+                    <path d="M12 16v8" />
+                  </svg>
+                </span>
+              </div>
+              <h3>Gobernanza y procesos</h3>
+              <p>
+                Ordenamos la operación: análisis de negocio, BPMN 2.0, tableros de
+                indicadores y marcos ITIL y COBIT adaptados a tu tamaño.
+              </p>
+              <ul class="tags">
+                <li>BPMN</li>
+                <li>ITIL</li>
+                <li>COBIT</li>
+                <li>ITSM</li>
+              </ul>
+            </article>
+
+            <article class="cap" data-reveal data-reveal-delay="120">
+              <div class="cap__top">
+                <span class="cap__num">06</span>
+                <span class="cap__icon" aria-hidden="true">
+                  <svg viewBox="0 0 40 40">
+                    <ellipse cx="20" cy="11" rx="11" ry="4.5" />
+                    <path d="M9 11v9c0 2.5 5 4.5 11 4.5s11-2 11-4.5v-9" />
+                    <path d="M9 20v9c0 2.5 5 4.5 11 4.5s11-2 11-4.5v-9" />
+                  </svg>
+                </span>
+              </div>
+              <h3>Datos y producto</h3>
+              <p>
+                Modelamos la información, prototipamos la interfaz y dejamos tableros que
+                ayudan a decidir, no solo a mirar números.
+              </p>
+              <ul class="tags">
+                <li>Bases de datos</li>
+                <li>Tableros</li>
+                <li>UX/UI</li>
+                <li>Prototipos</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================== servicios ========================== -->
+      <section class="section section--paper" id="servicios">
+        <div class="wrap">
+          <div class="section-head" data-reveal>
+            <p class="kicker">02 — Servicios</p>
+            <h2>Formas concretas de trabajar juntos</h2>
+            <p class="lead">
+              Elige el punto de entrada. Si no sabes cuál te conviene, el diagnóstico lo
+              define contigo en una llamada.
+            </p>
+          </div>
+
+          <div class="svc-list">
+            <article class="svc" data-reveal>
+              <span class="svc__idx">01</span>
+              <h3>Diagnóstico tecnológico</h3>
+              <p>
+                Revisamos procesos, sistemas, arquitectura y deuda técnica. Entregamos un
+                mapa de riesgos y una hoja de ruta priorizada por impacto y esfuerzo.
+              </p>
+              <div class="svc__meta">Proyecto corto<span>Auditoría y hoja de ruta</span></div>
+            </article>
+
+            <article class="svc" data-reveal>
+              <span class="svc__idx">02</span>
+              <h3>Desarrollo a la medida</h3>
+              <p>
+                Aplicaciones web y móviles, portales de clientes, integraciones con ERP y
+                CRM. Entregas por iteraciones con demo y pruebas en cada etapa.
+              </p>
+              <div class="svc__meta">Proyecto o equipo<span>Producto y desarrollo</span></div>
+            </article>
+
+            <article class="svc" data-reveal>
+              <span class="svc__idx">03</span>
+              <h3>Automatización e IA</h3>
+              <p>
+                Agentes y flujos que leen correos, clasifican solicitudes, llenan sistemas y
+                avisan a tu equipo. Empezamos por un proceso acotado y medimos el ahorro.
+              </p>
+              <div class="svc__meta">Proceso acotado<span>IA aplicada</span></div>
+            </article>
+
+            <article class="svc" data-reveal>
+              <span class="svc__idx">04</span>
+              <h3>Fábrica de software y QA</h3>
+              <p>
+                Squads dedicados a tu producto con aseguramiento de calidad incluido:
+                pruebas funcionales, regresión, UAT y documentación viva.
+              </p>
+              <div class="svc__meta">Equipo dedicado<span>Desarrollo + calidad</span></div>
+            </article>
+
+            <article class="svc" data-reveal>
+              <span class="svc__idx">05</span>
+              <h3>Gobierno de TI y PMO</h3>
+              <p>
+                Portafolio de proyectos, riesgos, indicadores y acuerdos de servicio.
+                Alineamos la inversión tecnológica con lo que el negocio necesita.
+              </p>
+              <div class="svc__meta">Acompañamiento<span>ITIL · COBIT · PMO</span></div>
+            </article>
+
+            <article class="svc" data-reveal>
+              <span class="svc__idx">06</span>
+              <h3>Adopción ágil y formación</h3>
+              <p>
+                Capacitación y acompañamiento en Scrum, SAFe y liderazgo ágil, con talleres
+                para equipos y dirección, no solo para el equipo de desarrollo.
+              </p>
+              <div class="svc__meta">Talleres<span>Equipos y líderes</span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ casos ============================ -->
+      <section class="section" id="casos">
+        <div class="wrap">
+          <div class="section-head" data-reveal>
+            <p class="kicker">03 — Casos</p>
+            <h2>Trabajo que ya está operando</h2>
+            <p class="lead">
+              Proyectos de distintos sectores, todos con el mismo criterio: resolver el
+              proceso completo, no solo la pantalla.
+            </p>
+          </div>
+
+          <div class="cases">
+            <article class="case case--wide" data-reveal>
+              <div class="case__media">
+                <img
+                  src="hmv-assets/images/portfolio/portfolio-1.jpg"
+                  alt="Software médico en operación"
+                  loading="lazy"
+                />
+              </div>
+              <div class="case__body">
+                <span class="case__tag">Salud</span>
+                <h3>Software médico</h3>
+                <p>
+                  Aplicaciones para la operación clínica: registro de pacientes, consulta y
+                  seguimiento, con control de accesos y trazabilidad de la información.
+                </p>
+              </div>
+            </article>
+
+            <article class="case" data-reveal>
+              <div class="case__media">
+                <img
+                  src="hmv-assets/images/portfolio/portfolio-2.jpg"
+                  alt="Sistema de gestión de horas de vuelo"
+                  loading="lazy"
+                />
+              </div>
+              <div class="case__body">
+                <span class="case__tag">Aviación</span>
+                <h3>Gestión de horas de vuelo</h3>
+                <p>Control operativo y cálculo de horas para tripulación y aeronaves.</p>
+              </div>
+            </article>
+
+            <article class="case" data-reveal>
+              <div class="case__media">
+                <img
+                  src="hmv-assets/images/portfolio/portfolio-7.jpg"
+                  alt="Plataforma de pagos en línea"
+                  loading="lazy"
+                />
+              </div>
+              <div class="case__body">
+                <span class="case__tag">Fintech</span>
+                <h3>Pagos en línea y criptomonedas</h3>
+                <p>Pasarelas de pago, conciliación y operaciones con activos digitales.</p>
+              </div>
+            </article>
+
+            <article class="case" data-reveal>
+              <div class="case__media">
+                <img
+                  src="hmv-assets/images/portfolio/portfolio-8.jpg"
+                  alt="Sistema de gestión de flotas vehiculares"
+                  loading="lazy"
+                />
+              </div>
+              <div class="case__body">
+                <span class="case__tag">Movilidad</span>
+                <h3>Gestión de flotas vehiculares</h3>
+                <p>Seguimiento de unidades, mantenimiento y costos de operación.</p>
+              </div>
+            </article>
+
+            <article class="case" data-reveal>
+              <div class="case__media">
+                <img
+                  src="hmv-assets/images/portfolio/portfolio-4.jpg"
+                  alt="Modelado de procesos BPMN y calidad"
+                  loading="lazy"
+                />
+              </div>
+              <div class="case__body">
+                <span class="case__tag">Procesos</span>
+                <h3>Procesos BPMN y calidad</h3>
+                <p>Modelado, portal de procesos y sistemas de gestión de calidad.</p>
+              </div>
+            </article>
+
+            <article class="case" data-reveal>
+              <div class="case__media">
+                <img
+                  src="hmv-assets/images/portfolio/portfolio-6.jpg"
+                  alt="Tableros de indicadores para toma de decisiones"
+                  loading="lazy"
+                />
+              </div>
+              <div class="case__body">
+                <span class="case__tag">Datos</span>
+                <h3>Tableros y decisiones</h3>
+                <p>Indicadores de operación y dirección en un solo lugar.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================== proceso =========================== -->
+      <section class="section section--ink" id="proceso">
+        <div class="wrap">
+          <div class="section-head" data-reveal>
+            <p class="kicker">04 — Proceso</p>
+            <h2>Un método claro, sin sorpresas</h2>
+            <p class="lead">
+              Cada etapa tiene un entregable que puedes revisar. Si algo no cuadra, se
+              ajusta antes de seguir.
+            </p>
+          </div>
+
+          <div class="process">
+            <article class="step" data-reveal>
+              <span class="step__num">01</span>
+              <h3>Descubrimiento</h3>
+              <p>Entendemos el negocio, quién usa el sistema y qué duele hoy.</p>
+            </article>
+            <article class="step" data-reveal data-reveal-delay="60">
+              <span class="step__num">02</span>
+              <h3>Diagnóstico y alcance</h3>
+              <p>Priorizamos, estimamos y dejamos por escrito qué entra y qué no.</p>
+            </article>
+            <article class="step" data-reveal data-reveal-delay="120">
+              <span class="step__num">03</span>
+              <h3>Arquitectura y diseño</h3>
+              <p>UX/UI y diseño técnico antes de escribir la primera línea.</p>
+            </article>
+            <article class="step" data-reveal data-reveal-delay="180">
+              <span class="step__num">04</span>
+              <h3>Entrega iterativa</h3>
+              <p>Sprints con demo, pruebas y despliegue continuo a producción.</p>
+            </article>
+            <article class="step" data-reveal data-reveal-delay="240">
+              <span class="step__num">05</span>
+              <h3>Evolución</h3>
+              <p>Soporte, métricas y siguientes versiones con el equipo ya entrenado.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ cifras =========================== -->
+      <section class="section section--tight">
+        <div class="wrap">
+          <div class="section-head" data-reveal>
+            <p class="kicker">05 — Trayectoria</p>
+            <h2>Lo que hay detrás de cada entrega</h2>
+          </div>
+          <div class="stats">
+            <div class="stat" data-reveal>
+              <div class="stat__num"><span class="plus">+</span>50</div>
+              <p>Clientes satisfechos en distintos sectores</p>
+            </div>
+            <div class="stat" data-reveal data-reveal-delay="60">
+              <div class="stat__num"><span class="plus">+</span>10</div>
+              <p>Implementaciones ágiles acompañadas</p>
+            </div>
+            <div class="stat" data-reveal data-reveal-delay="120">
+              <div class="stat__num">2017</div>
+              <p>Año de fundación, con experiencia previa de más de 20 años</p>
+            </div>
+            <div class="stat" data-reveal data-reveal-delay="180">
+              <div class="stat__num"><span class="plus">+</span>100k</div>
+              <p>Líneas de código en sistemas en operación</p>
             </div>
           </div>
         </div>
-        <!-- End row -->
-        <div class="row">
-          <div class="col-md-12">
-            <div id="clients-slider" class="clients-logo-slider">
-              <img src="hmv-assets/images/client-logo/logo-1.png" alt="" />
-              <img src="hmv-assets/images/client-logo/logo-2.png" alt="" />
-              <img src="hmv-assets/images/client-logo/logo-3.png" alt="" />
-              <img src="hmv-assets/images/client-logo/logo-4.png" alt="" />
-              <img src="hmv-assets/images/client-logo/logo-5.png" alt="" />
-              <img src="hmv-assets/images/client-logo/logo-6.png" alt="" />
-              <img src="hmv-assets/images/client-logo/logo-7.png" alt="" />
-              <img src="hmv-assets/images/client-logo/logo-8.png" alt="" />
-            </div>
-          </div>
-        </div>
-      </div>
-      <!-- End container -->
-    </section>
-    <!-- End section -->
-    <!--
-		Start Counter Section
-		==================================== -->
+      </section>
 
-    <section class="counter-wrapper section-sm">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-12 text-center">
-            <div class="title">
-              <h2 data-langkey="award"></h2>
-              <p data-langkey="award-desc"></p>
-            </div>
-          </div>
-          <!-- first count item -->
-          <div class="col-md-3 col-sm-6 col-xs-6 text-center">
-            <div class="counters-item">
-              <i class="tf-ion-ios-alarm-outline"></i>
-              <div>+<span class="counter" data-count="50">0</span></div>
-              <h3 data-langkey="award1"></h3>
-            </div>
-          </div>
-          <!-- end first count item -->
-
-          <!-- second count item -->
-          <div class="col-md-3 col-sm-6 col-xs-6 text-center">
-            <div class="counters-item">
-              <i class="tf-ion-ios-analytics-outline"></i>
-              <div>
-                +
-                <span class="counter" data-count="10">0</span>
-              </div>
-              <h3 data-langkey="award2"></h3>
-            </div>
-          </div>
-          <!-- end second count item -->
-
-          <!-- third count item -->
-          <div class="col-md-3 col-sm-6 col-xs-6 text-center">
-            <div class="counters-item">
-              <i class="tf-ion-ios-compose-outline"></i>
-              <div>+ <span class="counter" data-count="200">0</span></div>
-              <h3 data-langkey="award3"></h3>
-            </div>
-          </div>
-          <!-- end third count item -->
-
-          <!-- fourth count item -->
-          <div class="col-md-3 col-sm-6 col-xs-6 text-center">
-            <div class="counters-item kill-border">
-              <i class="tf-ion-ios-bolt-outline"></i>
-              <div>
-                +
-                <span class="counter" data-count="100000">0</span>
-              </div>
-              <h3 data-langkey="award4"></h3>
-            </div>
-          </div>
-          <!-- end fourth count item -->
-        </div>
-        <!-- end row -->
-      </div>
-      <!-- end container -->
-    </section>
-    <!-- end section -->
-    <!-- Start Portfolio Section
-		=========================================== -->
-
-    <section class="portfolio section-sm" id="portfolio">
-      <div class="container-fluid">
-        <div class="row">
-          <div class="col-lg-12">
-            <!-- section title -->
-            <div class="title text-center">
-              <h2 data-langkey="our-work"></h2>
-              <p data-langkey="our-work-desc"></p>
-              <div class="border"></div>
-            </div>
-            <!-- /section title -->
-
-            <!--<div class="portfolio-filter">
-              <button type="button" data-filter="all">All</button>
-              <button type="button" data-filter="photography">
-                Photography
-              </button>
-              <button type="button" data-filter="ios">IOS App</button>
-              <button type="button" data-filter="development">
-                Development
-              </button>
-              <button type="button" data-filter="design">Design</button>
-            </div>-->
-
-            <div class="row filtr-container">
-              <div
-                class="col-md-3 col-sm-6 col-xs-6 filtr-item"
-                data-category="mix, design"
-              >
-                <div class="portfolio-block">
-                  <img
-                    class="img-fluid"
-                    src="hmv-assets/images/portfolio/portfolio-1.jpg"
-                    alt=""
-                  />
-                  <div class="caption">
-                    <a
-                      class="search-icon"
-                      href="hmv-assets/images/portfolio/portfolio-1.jpg"
-                      data-lightbox="image-1"
-                    >
-                      <i class="tf-ion-ios-search-strong"></i>
-                    </a>
-                    <h4><a href="" data-langkey="portfolio1"></a></h4>
-                  </div>
-                </div>
-              </div>
-              <div
-                class="col-md-3 col-sm-6 col-xs-6 filtr-item"
-                data-category="mix, design, ios"
-              >
-                <div class="portfolio-block">
-                  <img
-                    class="img-fluid"
-                    src="hmv-assets/images/portfolio/portfolio-2.jpg"
-                    alt=""
-                  />
-                  <div class="caption">
-                    <a
-                      class="search-icon"
-                      href="hmv-assets/images/portfolio/portfolio-2.jpg"
-                      data-lightbox="image-1"
-                    >
-                      <i class="tf-ion-ios-search-strong"></i>
-                    </a>
-                    <h4><a href="" data-langkey="portfolio2"></a></h4>
-                  </div>
-                </div>
-              </div>
-              <div
-                class="col-md-3 col-sm-6 col-xs-6 filtr-item"
-                data-category="mix, photography, development"
-              >
-                <div class="portfolio-block">
-                  <img
-                    class="img-fluid"
-                    src="hmv-assets/images/portfolio/portfolio-3.jpg"
-                    alt=""
-                  />
-                  <div class="caption">
-                    <a
-                      class="search-icon"
-                      href="hmv-assets/images/portfolio/portfolio-3.jpg"
-                      data-lightbox="image-1"
-                    >
-                      <i class="tf-ion-ios-search-strong"></i>
-                    </a>
-                    <h4><a href="" data-langkey="portfolio3"></a></h4>
-                  </div>
-                </div>
-              </div>
-              <div
-                class="col-md-3 col-sm-6 col-xs-6 filtr-item"
-                data-category="mix, photography, ios"
-              >
-                <div class="portfolio-block">
-                  <img
-                    class="img-fluid"
-                    src="hmv-assets/images/portfolio/portfolio-4.jpg"
-                    alt=""
-                  />
-                  <div class="caption">
-                    <a
-                      class="search-icon"
-                      href="hmv-assets/images/portfolio/portfolio-4.jpg"
-                      data-lightbox="image-1"
-                    >
-                      <i class="tf-ion-ios-search-strong"></i>
-                    </a>
-                    <h4><a href="" data-langkey="portfolio4"></a></h4>
-                  </div>
-                </div>
-              </div>
-              <div
-                class="col-md-3 col-sm-6 col-xs-6 filtr-item"
-                data-category="mix, design"
-              >
-                <div class="portfolio-block">
-                  <img
-                    class="img-fluid"
-                    src="hmv-assets/images/portfolio/portfolio-5.jpg"
-                    alt=""
-                  />
-                  <div class="caption">
-                    <a
-                      class="search-icon"
-                      href="hmv-assets/images/portfolio/portfolio-5.jpg"
-                      data-lightbox="image-1"
-                    >
-                      <i class="tf-ion-ios-search-strong"></i>
-                    </a>
-                    <h4><a href="" data-langkey="portfolio5"></a></h4>
-                  </div>
-                </div>
-              </div>
-              <div
-                class="col-md-3 col-sm-6 col-xs-6 filtr-item"
-                data-category="mix, design, development"
-              >
-                <div class="portfolio-block">
-                  <img
-                    class="img-fluid"
-                    src="hmv-assets/images/portfolio/portfolio-6.jpg"
-                    alt=""
-                  />
-                  <div class="caption">
-                    <a
-                      class="search-icon"
-                      href="hmv-assets/images/portfolio/portfolio-6.jpg"
-                      data-lightbox="image-1"
-                    >
-                      <i class="tf-ion-ios-search-strong"></i>
-                    </a>
-                    <h4><a href="" data-langkey="portfolio6"></a></h4>
-                  </div>
-                </div>
-              </div>
-              <div
-                class="col-md-3 col-sm-6 col-xs-6 filtr-item"
-                data-category="mix, photography"
-              >
-                <div class="portfolio-block">
-                  <img
-                    class="img-fluid"
-                    src="hmv-assets/images/portfolio/portfolio-7.jpg"
-                    alt=""
-                  />
-                  <div class="caption">
-                    <a
-                      class="search-icon"
-                      href="hmv-assets/images/portfolio/portfolio-7.jpg"
-                      data-lightbox="image-1"
-                    >
-                      <i class="tf-ion-ios-search-strong"></i>
-                    </a>
-                    <h4><a href="" data-langkey="portfolio7"></a></h4>
-                  </div>
-                </div>
-              </div>
-              <div
-                class="col-md-3 col-sm-6 col-xs-6 filtr-item"
-                data-category="mix, design, development"
-              >
-                <div class="portfolio-block">
-                  <img
-                    class="img-fluid"
-                    src="hmv-assets/images/portfolio/portfolio-8.jpg"
-                    alt=""
-                  />
-                  <div class="caption">
-                    <a
-                      class="search-icon"
-                      href="hmv-assets/images/portfolio/portfolio-8.jpg"
-                      data-lightbox="image-1"
-                    >
-                      <i class="tf-ion-ios-search-strong"></i>
-                    </a>
-                    <h4><a href="" data-langkey="portfolio8"></a></h4>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <!-- /end col-lg-12 -->
-        </div>
-        <!-- end row -->
-      </div>
-      <!-- end container -->
-    </section>
-    <!-- End section -->
-
-    <!-- Start Pricing section
-		=========================================== -->
-    <section class="pricing-table" id="process">
-      <div class="container">
-        <div class="row">
-          <!-- section title -->
-          <div class="col-12">
-            <div class="title title-white text-center">
-              <h2 data-langkey="process"></h2>
-              <p data-langkey="process-desc"></p>
-              <div class="border"></div>
-            </div>
-          </div>
-          <!-- /section title -->
-
-          <!-- single pricing table -->
-          <div class="col-12">
+      <!-- ============================ cita ============================ -->
+      <section class="section section--paper section--tight">
+        <div class="wrap quote">
+          <div class="quote__media" data-reveal>
             <img
-              src="hmv-assets/images/timeline.svg"
-              style="border-radius: 20px"
+              src="hmv-assets/images/company/company-image.jpg"
+              alt="Equipo de HMV Soluciones trabajando en un proyecto"
+              loading="lazy"
             />
           </div>
-          <!-- end single pricing table -->
-        </div>
-        <!-- End row -->
-      </div>
-      <!-- End container -->
-    </section>
-    <!-- End section -->
-    <!-- Start Testimonial
-=========================================== -->
-
-    <section class="testimonial section" id="testimonial">
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-12">
-            <!-- testimonial wrapper -->
-            <div class="testimonial-slider">
-              <!-- testimonial single -->
-              <div class="item text-center">
-                <i class="tf-ion-chatbubbles"></i>
-                <!-- client info -->
-                <div class="client-details">
-                  <p data-langkey="motivationCEO"></p>
-                </div>
-                <!-- /client info -->
-                <!-- client photo -->
-                <div class="client-thumb">
-                  <img
-                    src="hmv-assets/images/client-logo/clients-1.jpg"
-                    class="img-fluid"
-                    alt=""
-                  />
-                </div>
-
-                <div class="client-meta">
-                  <h3>CEO, HMV Soluciones</h3>
-                  <!--<span>CEO, HMV Soluciones</span>-->
-                </div>
-                <!-- /client photo -->
-              </div>
-              <!-- /testimonial single -->
-
-              <!-- testimonial single -->
-              <div class="item text-center">
-                <i class="tf-ion-chatbubbles"></i>
-                <!-- client info -->
-                <div class="client-details">
-                  <p data-langkey="motivationCFO"></p>
-                </div>
-                <!-- /client info -->
-                <!-- client photo -->
-                <div class="client-thumb">
-                  <img
-                    src="hmv-assets/images/client-logo/clients-1.jpg"
-                    class="img-fluid"
-                    alt=""
-                  />
-                </div>
-                <div class="client-meta">
-                  <h3>CFO, HMV Soluciones</h3>
-                  <!--<span>CEO , Company Name</span>-->
-                </div>
-                <!-- /client photo -->
-              </div>
-              <!-- /testimonial single -->
-
-              <!-- testimonial single -->
-              <div class="item text-center">
-                <i class="tf-ion-chatbubbles"></i>
-                <!-- client info -->
-                <div class="client-details">
-                  <p data-langkey="motivationCSO"></p>
-                </div>
-                <!-- /client info -->
-                <!-- client photo -->
-                <div class="client-thumb">
-                  <img
-                    src="hmv-assets/images/client-logo/clients-1.jpg"
-                    class="img-fluid"
-                    alt=""
-                  />
-                </div>
-                <div class="client-meta">
-                  <h3>CFO, HMV Soluciones</h3>
-                  <!--<span>CEO , Company Name</span>-->
-                </div>
-                <!-- /client photo -->
-              </div>
-              <!-- /testimonial single -->
-            </div>
+          <div data-reveal data-reveal-delay="80">
+            <blockquote>
+              Las grandes cosas se crean al lado de grandes personas. Por eso el equipo se
+              elige con cuidado y se queda mucho tiempo.
+            </blockquote>
+            <cite>Dirección · HMV Soluciones</cite>
           </div>
-          <!-- end col lg 12 -->
         </div>
-        <!-- End row -->
-      </div>
-      <!-- End container -->
-    </section>
-    <!-- End Section -->
+      </section>
 
-    <!--Start Contact Us
-	=========================================== -->
-    <section class="contact-us" id="contact">
-      <div class="container">
-        <div class="row">
-          <!-- section title -->
-          <div class="col-12">
-            <div class="title text-center">
-              <h2 data-langkey="contact"></h2>
-              <p data-langkey="contact-desc"></p>
-              <div class="border"></div>
-            </div>
+      <!-- ========================== preguntas ========================== -->
+      <section class="section" id="preguntas">
+        <div class="wrap">
+          <div class="section-head" data-reveal>
+            <p class="kicker">06 — Preguntas frecuentes</p>
+            <h2>Lo que suelen preguntarnos antes de empezar</h2>
           </div>
-          <!-- /section title -->
 
-          <!-- Contact Details -->
-          <div class="contact-details col-md-6">
-            <h3 data-langkey="contact-details"></h3>
-            <p data-langkey="contact-details-desc"></p>
-            <ul class="contact-short-info">
+          <div class="faq" data-reveal>
+            <details>
+              <summary>
+                ¿Cómo empiezo un proyecto con HMV Soluciones?
+                <span class="sign" aria-hidden="true"></span>
+              </summary>
+              <p>
+                Escríbenos por WhatsApp o correo y agendamos una llamada de diagnóstico de
+                30 minutos sin costo. Revisamos tu proceso, tus sistemas actuales y tus
+                restricciones; después te decimos con claridad si somos el equipo adecuado y
+                qué seguiría.
+              </p>
+            </details>
+
+            <details>
+              <summary>
+                ¿Trabajan con empresas fuera de Ciudad de México y Morelia?
+                <span class="sign" aria-hidden="true"></span>
+              </summary>
+              <p>
+                Sí. Trabajamos en remoto con clientes de todo México y Latinoamérica, con
+                reuniones por videollamada y entregas por etapas.
+              </p>
+            </details>
+
+            <details>
+              <summary>
+                ¿Cómo cobran los proyectos?
+                <span class="sign" aria-hidden="true"></span>
+              </summary>
+              <p>
+                Por proyecto con alcance y entregables definidos, o por equipo dedicado con
+                un costo mensual. En ambos casos la propuesta incluye precio por etapa antes
+                de empezar.
+              </p>
+            </details>
+
+            <details>
+              <summary>
+                ¿Pueden continuar un proyecto que ya está en marcha?
+                <span class="sign" aria-hidden="true"></span>
+              </summary>
+              <p>
+                Sí. Empezamos con una revisión de código y arquitectura para entender el
+                estado real, identificar riesgos y proponer un plan de continuación.
+              </p>
+            </details>
+
+            <details>
+              <summary>
+                ¿Qué tecnologías utilizan?
+                <span class="sign" aria-hidden="true"></span>
+              </summary>
+              <p>
+                Trabajamos con Java, TypeScript, React, Astro, Flutter, PHP, PostgreSQL y
+                MySQL, APIs e integraciones, Docker y despliegues en nube. Elegimos la
+                tecnología según el problema, no al revés.
+              </p>
+            </details>
+
+            <details>
+              <summary>
+                ¿Firman acuerdos de confidencialidad?
+                <span class="sign" aria-hidden="true"></span>
+              </summary>
+              <p>
+                Sí. Firmamos NDA antes de revisar información sensible y trabajamos con
+                accesos mínimos necesarios.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================== contacto =========================== -->
+      <section class="section section--paper" id="contacto">
+        <div class="wrap contact-grid">
+          <div data-reveal>
+            <p class="eyebrow">Hablemos</p>
+            <h2>Cuéntanos qué necesitas resolver</h2>
+            <p class="lead">
+              Una llamada de 30 minutos suele ser suficiente para saber si podemos ayudar.
+              Si no somos la opción correcta, te lo decimos y te orientamos.
+            </p>
+
+            <ul class="contact-list">
               <li>
-                <i class="tf-ion-ios-home"></i>
-                <span>CDMX, Michoac&aacute;n</span>
+                <span class="k">WhatsApp</span>
+                <span>
+                  <a href="https://wa.me/5215518172592" target="_blank" rel="noopener">
+                    +52 55 1817 2592
+                  </a>
+                </span>
               </li>
               <li>
-                <i class="tf-ion-android-phone-portrait"></i>
-                <span>Phone: +52-55-18-17-25-92</span>
+                <span class="k">Teléfono</span>
+                <span>
+                  <a href="tel:+524421265644">+52 442 126 5644</a>
+                </span>
               </li>
               <li>
-                <i class="tf-ion-android-phone-portrait"></i>
-                <span>Phone2: +52-442-12-65-644</span>
+                <span class="k">Correo</span>
+                <span>
+                  <a href="mailto:servicio@hmvsoluciones.com">servicio@hmvsoluciones.com</a>
+                </span>
               </li>
               <li>
-                <i class="tf-ion-android-mail"></i>
-                <span>Email: servicio@hmvsoluciones.com</span>
+                <span class="k">Ubicación</span>
+                <span>Ciudad de México · Morelia, Michoacán</span>
               </li>
             </ul>
-            <!-- Footer Social Links -->
-            <div class="social-icon">
-              <ul>
-                <li>
-                  <a
-                    target="_blank"
-                    href="https://www.facebook.com/HMV-Soluciones-101028005086903"
-                    ><i class="tf-ion-social-facebook"></i
-                  ></a>
-                </li>
-                <li>
-                  <a
-                    target="_blank"
-                    href="https://api.whatsapp.com/send?phone=5215518172592&text=Quiero%20informaci%C3%B3n%20de%20los%20productos%20o%20servicios%20de%20HMV%20Soluciones"
-                    ><i class="tf-ion-social-whatsapp"></i
-                  ></a>
-                </li>
-                <li>
-                  <a
-                    target="_blank"
-                    href="https://www.linkedin.com/company/hmv-soluciones/"
-                    ><i class="tf-ion-social-linkedin-outline"></i
-                  ></a>
-                </li>
-              </ul>
-            </div>
-            <!--/. End Footer Social Links -->
-          </div>
-          <!-- / End Contact Details -->
 
-          <!-- Contact Form -->
-          <div class="contact-form col-md-6" style="text-align: center">
-            <img
-              style="width: 300px; border-radius: 10px"
-              src="hmv-assets/images/contact.webp"
-              alt=""
-            />
+            <div class="socials">
+              <a
+                href="https://www.linkedin.com/company/hmv-soluciones/"
+                target="_blank"
+                rel="noopener"
+                aria-label="LinkedIn de HMV Soluciones"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.75V21h-4v-5.4c0-1.3-.03-3-1.85-3-1.85 0-2.13 1.42-2.13 2.9V21H9z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://www.facebook.com/HMV-Soluciones-101028005086903"
+                target="_blank"
+                rel="noopener"
+                aria-label="Facebook de HMV Soluciones"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M14.5 21v-7.5h2.6l.4-3h-3V8.6c0-.87.25-1.46 1.5-1.46h1.6V4.45c-.28-.04-1.24-.12-2.36-.12-2.33 0-3.94 1.42-3.94 4.04v2.13H8.6v3h2.7V21z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://wa.me/5215518172592"
+                target="_blank"
+                rel="noopener"
+                aria-label="WhatsApp de HMV Soluciones"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M12.04 2a9.9 9.9 0 00-8.5 15l-1.3 4.4 4.5-1.3A9.9 9.9 0 1012.04 2zm0 1.8a8.1 8.1 0 016.9 12.4l-.3.5.7 2.4-2.5-.7-.5.3a8.1 8.1 0 11-4.3-14.9zm-3.2 4c-.2 0-.5 0-.7.3-.3.3-.9.9-.9 2s.8 2.3 1 2.5c.1.2 1.7 2.7 4.2 3.7 2 .8 2.5.7 2.9.6.5 0 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.7-.4-1.4-.7c-.2-.1-.4-.1-.5.1l-.6.8c-.1.2-.3.2-.5.1a6.6 6.6 0 01-1.9-1.2 7.2 7.2 0 01-1.3-1.7c-.1-.2 0-.3.1-.4l.4-.5c.1-.2.1-.3 0-.5l-.6-1.5c-.2-.4-.4-.4-.6-.4z"
+                  />
+                </svg>
+              </a>
+            </div>
           </div>
-          <!-- ./End Contact Form -->
+
+          <form class="form" id="contact-form" data-reveal data-reveal-delay="80">
+            <div class="form__row">
+              <div class="field">
+                <label for="name">Nombre</label>
+                <input id="name" name="name" type="text" autocomplete="name" placeholder="Tu nombre" required />
+              </div>
+              <div class="field">
+                <label for="company">Empresa</label>
+                <input id="company" name="company" type="text" autocomplete="organization" placeholder="Opcional" />
+              </div>
+            </div>
+
+            <div class="form__row">
+              <div class="field">
+                <label for="email">Correo</label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="nombre@empresa.com" required />
+              </div>
+              <div class="field">
+                <label for="phone">WhatsApp</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Opcional" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="topic">¿Qué necesitas?</label>
+              <select id="topic" name="topic">
+                <option>Diagnóstico tecnológico</option>
+                <option>Desarrollo a la medida</option>
+                <option>Automatización e IA</option>
+                <option>Fábrica de software y QA</option>
+                <option>Gobierno de TI y PMO</option>
+                <option>Adopción ágil y formación</option>
+                <option>Otro</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message">Mensaje</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Cuéntanos el proceso o sistema que quieres mejorar."
+                required
+              ></textarea>
+            </div>
+
+            <label class="check">
+              <input type="checkbox" name="privacy" required />
+              <span>
+                Acepto el
+                <a href="aviso-de-privacidad.html">aviso de privacidad</a> y el uso de mis
+                datos para que me contacten.
+              </span>
+            </label>
+
+            <div class="form__actions">
+              <button class="btn" type="submit" data-channel="whatsapp">
+                Enviar por WhatsApp
+                <span class="arrow" aria-hidden="true">→</span>
+              </button>
+              <button class="btn btn--ghost btn--sm" type="button" data-channel="email">
+                Enviar por correo
+              </button>
+            </div>
+            <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+            <p class="form__note">
+              El formulario abre WhatsApp o tu correo con el mensaje ya escrito. No se
+              guarda nada en este sitio.
+            </p>
+          </form>
         </div>
-        <!-- end row -->
-      </div>
-      <!-- end container -->
-    </section>
-    <!-- end section -->
+      </section>
+    </main>
 
-    <!--================================
-=            Google Map            =
-=================================-->
+    <!-- ============================ footer ============================ -->
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="index.html" aria-label="HMV Soluciones">
+              <img src="hmv-assets/images/logob.png" alt="HMV Soluciones" width="132" height="49" loading="lazy" />
+            </a>
+            <p>
+              Compromiso real, transformación que genera valor. Software, automatización e
+              ingeniería para empresas que quieren crecer con orden.
+            </p>
+          </div>
 
-    <footer id="footer" class="bg-one">
-      <div class="top-footer">
-        <div class="container">
-          <div class="row">
-            <div class="col-sm-3 col-md-3 col-lg-3">
-              <h3 data-langkey="about-us"></h3>
-              <p data-langkey="about-us-info-resume"></p>
-            </div>
-            <!-- End of .col-sm-3 -->
+          <div>
+            <h3>Capacidades</h3>
+            <ul>
+              <li><a href="#capacidades">Tecnología e innovación</a></li>
+              <li><a href="#capacidades">Arquitectura e ingeniería</a></li>
+              <li><a href="#capacidades">Metodologías ágiles</a></li>
+              <li><a href="#capacidades">Gobernanza y procesos</a></li>
+            </ul>
+          </div>
 
-            <div class="col-sm-3 col-md-3 col-lg-3">
-              <ul>
-                <li><h3 data-langkey="services"></h3></li>
-                <li><a href="#services" data-langkey="service1"></a></li>
-                <li><a href="#services" data-langkey="service5"></a></li>
-                <li><a href="#services" data-langkey="service6"></a></li>
-              </ul>
-            </div>
-            <!-- End of .col-sm-3 -->
+          <div>
+            <h3>Empresa</h3>
+            <ul>
+              <li><a href="#casos">Casos</a></li>
+              <li><a href="#proceso">Proceso</a></li>
+              <li><a href="#preguntas">Preguntas frecuentes</a></li>
+              <li><a href="#contacto">Contacto</a></li>
+            </ul>
+          </div>
 
-            <div class="col-sm-3 col-md-3 col-lg-3">
-              <ul>
-                <li><h3>Menu</h3></li>
-                <li><a href="#about" data-langkey="about-us"></a></li>
-                <li><a href="#services" data-langkey="services"></a></li>
-                <li><a href="#skills" data-langkey="skills"></a></li>
-                <li><a href="#portfolio" data-langkey="our-work"></a></li>
-                <li><a href="#process" data-langkey="process"></a></li>
-                <li><a href="#contact" data-langkey="contact"></a></li>
-              </ul>
-            </div>
-            <!-- End of .col-sm-3 -->
-
-            <div class="col-sm-3 col-md-3 col-lg-3">
-              <ul>
-                <li><h3 data-langkey="socialFooter"></h3></li>
-                <li>
-                  <a
-                    target="_blank"
-                    href="https://www.facebook.com/HMV-Soluciones-101028005086903"
-                    >Facebook</a
-                  >
-                </li>
-                <li>
-                  <a
-                    target="_blank"
-                    href="https://www.linkedin.com/company/hmv-soluciones/"
-                    >Linkedin</a
-                  >
-                </li>
-                <li>
-                  <a
-                    target="_blank"
-                    href="https://api.whatsapp.com/send?phone=5215519166477&text=Quiero%20informaci%C3%B3n%20de%20los%20productos%20o%20servicios%20de%20HMV%20Soluciones"
-                    >Whatsapp</a
-                  >
-                </li>
-              </ul>
-            </div>
-            <!-- End of .col-sm-3 -->
+          <div>
+            <h3>Contacto</h3>
+            <ul>
+              <li><a href="tel:+525518172592">+52 55 1817 2592</a></li>
+              <li><a href="tel:+524421265644">+52 442 126 5644</a></li>
+              <li><a href="mailto:servicio@hmvsoluciones.com">servicio@hmvsoluciones.com</a></li>
+              <li>Morelia, Michoacán · México</li>
+            </ul>
           </div>
         </div>
-        <!-- end container -->
-      </div>
-      <div class="footer-bottom">
-        <h5>Copyright 2017. All rights reserved HMV Soluciones</h5>
+
+        <div class="footer-bottom">
+          <span>© <span data-current-year>2026</span> HMV Soluciones. Todos los derechos reservados.</span>
+          <span>
+            <a href="aviso-de-privacidad.html">Aviso de privacidad</a>
+            <span aria-hidden="true"> · </span>
+            <a href="en/index.html" hreflang="en">English</a>
+          </span>
+        </div>
       </div>
     </footer>
-    <!-- end footer -->
 
-    <link
-      rel="stylesheet"
-      href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css"
-    />
     <a
-      href="https://api.whatsapp.com/send?phone=5215519166477&text=Quiero%20informaci%C3%B3n%20de%20los%20productos%20o%20servicios%20de%20HMV%20Soluciones"
-      class="float"
+      class="wa-float"
+      href="https://wa.me/5215518172592?text=Hola%20HMV%20Soluciones%2C%20quiero%20informaci%C3%B3n."
       target="_blank"
+      rel="noopener"
+      aria-label="Escríbenos por WhatsApp"
     >
-      <i class="fa fa-whatsapp my-float"></i>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          d="M12.04 2a9.9 9.9 0 00-8.5 15l-1.3 4.4 4.5-1.3A9.9 9.9 0 1012.04 2zm0 1.8a8.1 8.1 0 016.9 12.4l-.3.5.7 2.4-2.5-.7-.5.3a8.1 8.1 0 11-4.3-14.9zm-3.2 4c-.2 0-.5 0-.7.3-.3.3-.9.9-.9 2s.8 2.3 1 2.5c.1.2 1.7 2.7 4.2 3.7 2 .8 2.5.7 2.9.6.5 0 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.7-.4-1.4-.7c-.2-.1-.4-.1-.5.1l-.6.8c-.1.2-.3.2-.5.1a6.6 6.6 0 01-1.9-1.2 7.2 7.2 0 01-1.3-1.7c-.1-.2 0-.3.1-.4l.4-.5c.1-.2.1-.3 0-.5l-.6-1.5c-.2-.4-.4-.4-.6-.4z"
+        />
+      </svg>
+      <span>WhatsApp</span>
     </a>
 
-    <!-- end Footer Area
-    ========================================== -->
-
-    <!-- 
-    Essential Scripts
-    =====================================-->
-    <!-- Main jQuery -->
-    <script src="hmv-assets/plugins/jquery/jquery.min.js"></script>
-    <!-- Google Map -->
-    <!--
-    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBu5nZKbeK-WHQ70oqOWo-_4VmwOwKP9YQ"></script>
-    <script src="hmv-assets/plugins/google-map/gmap.js"></script>
--->
-    <!-- Form Validation -->
-    <script src="hmv-assets/plugins/form-validation/jquery.form.js"></script>
-    <script src="hmv-assets/plugins/form-validation/jquery.validate.min.js"></script>
-
-    <!-- Bootstrap4 -->
-    <script src="hmv-assets/plugins/bootstrap/js/bootstrap.min.js"></script>
-    <!-- Parallax -->
-    <script src="hmv-assets/plugins/parallax/jquery.parallax-1.1.3.js"></script>
-    <!-- lightbox -->
-    <script src="hmv-assets/plugins/lightbox2/dist/js/lightbox.min.js"></script>
-    <!-- Owl Carousel -->
-    <script src="hmv-assets/plugins/slick/slick.min.js"></script>
-    <!-- filter -->
-    <script src="hmv-assets/plugins/filterizr/jquery.filterizr.min.js"></script>
-    <!-- Smooth Scroll js -->
-    <script src="hmv-assets/plugins/smooth-scroll/smooth-scroll.min.js"></script>
-
-    <!-- Custom js -->
-    <script src="hmv-assets/js/script.js"></script>
-    <script src="hmv-assets/i18n.js"></script>
+    <script src="hmv-assets/js/site.js" defer></script>
   </body>
 </html>
