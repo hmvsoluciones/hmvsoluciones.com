@@ -282,6 +282,7 @@ ol {
 }
 
 .brand__word small {
+
   display: block;
   font-family: var(--sans);
   font-size: 0.54rem;
@@ -667,7 +668,7 @@ ol {
 
 .clients__row img {
   width: 100%;
-  height: 76px;
+  height: 88px;
   object-fit: contain;
   filter: grayscale(1) contrast(0.95);
   mix-blend-mode: multiply;
@@ -688,17 +689,35 @@ ol {
 
   .clients__row {
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 1rem;
+    gap: 1.2rem 1rem;
   }
 
   .clients__row img {
-    height: 62px;
+    height: 74px;
   }
 }
 
 @media (max-width: 640px) {
+  .clients {
+    padding: 1.4rem 0 1.1rem;
+  }
+
+  .clients__label {
+    font-size: 0.56rem;
+    letter-spacing: 0.16em;
+  }
+
+  .clients__label br {
+    display: none;
+  }
+
+  .clients__row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.1rem 0.8rem;
+  }
+
   .clients__row img {
-    height: 46px;
+    height: 62px;
   }
 }
 
